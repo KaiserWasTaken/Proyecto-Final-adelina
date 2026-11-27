@@ -1,0 +1,945 @@
+{
+  "backend/mvnw": {
+    "mtime": 1795396392.0,
+    "seen": 1795374848.5120752,
+    "ast_hash": "ab50dd89da7da2346b28003352eeeeeb",
+    "semantic_hash": "ab50dd89da7da2346b28003352eeeeeb"
+  },
+  "backend/pom.xml": {
+    "mtime": 1795381292.853842,
+    "seen": 1795381343.8662047,
+    "ast_hash": "f3a5547aff52a82e19f83d066e45e373",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/BackendApplication.java": {
+    "mtime": 1795396392.0,
+    "seen": 1795374848.5120752,
+    "ast_hash": "c39904db3ca58c31fba567a94c97b8b1",
+    "semantic_hash": "c39904db3ca58c31fba567a94c97b8b1"
+  },
+  "backend/src/test/java/com/bodriopopcorn/BackendApplicationTests.java": {
+    "mtime": 1795396392.0,
+    "seen": 1795374848.5120752,
+    "ast_hash": "f5aeb263f31ef2e43949db2769cf4180",
+    "semantic_hash": "f5aeb263f31ef2e43949db2769cf4180"
+  },
+  "frontend/.oxlintrc.json": {
+    "mtime": 1795374809.371781,
+    "seen": 1795374848.5120752,
+    "ast_hash": "5e6e3cea3e89137071c142dd7835b0ef",
+    "semantic_hash": "5e6e3cea3e89137071c142dd7835b0ef"
+  },
+  "frontend/package.json": {
+    "mtime": 1795378556.6930397,
+    "seen": 1795379252.3733969,
+    "ast_hash": "78e0a7cdcf4bdf4e6bc98ac78422d88b",
+    "semantic_hash": "78e0a7cdcf4bdf4e6bc98ac78422d88b"
+  },
+  "frontend/src/App.jsx": {
+    "mtime": 1795380424.3571684,
+    "seen": 1795380431.608888,
+    "ast_hash": "47d96472e92ac1546500aba5bb36a130",
+    "semantic_hash": ""
+  },
+  "frontend/src/main.jsx": {
+    "mtime": 1795378662.9282775,
+    "seen": 1795379252.3753836,
+    "ast_hash": "585e2b594589f38b9f44aea3a612031b",
+    "semantic_hash": "585e2b594589f38b9f44aea3a612031b"
+  },
+  "frontend/vite.config.js": {
+    "mtime": 1795378608.3150578,
+    "seen": 1795379252.3763819,
+    "ast_hash": "d89a216f883a62605ad2b461430f325c",
+    "semantic_hash": "d89a216f883a62605ad2b461430f325c"
+  },
+  ".github/copilot-instructions.md": {
+    "mtime": 1795373535.952595,
+    "seen": 1795375567.6399941,
+    "ast_hash": "ec2dc0dc7bef63488889f34de2f5584d",
+    "semantic_hash": "ec2dc0dc7bef63488889f34de2f5584d"
+  },
+  "README.md": {
+    "mtime": 1795381977.8512526,
+    "seen": 1795381986.158721,
+    "ast_hash": "5e7a9e7cc8a567d8b751b9339df76e55",
+    "semantic_hash": ""
+  },
+  "copilot-instructions.md": {
+    "mtime": 1795374658.269665,
+    "seen": 1795375567.6399941,
+    "ast_hash": "d7f736177f872b8e742280669233fe03",
+    "semantic_hash": "d7f736177f872b8e742280669233fe03"
+  },
+  "frontend/README.md": {
+    "mtime": 1795374809.600265,
+    "seen": 1795375567.6399941,
+    "ast_hash": "75eb386f17caf77fd6fe3ce1d90968ee",
+    "semantic_hash": "75eb386f17caf77fd6fe3ce1d90968ee"
+  },
+  "frontend/index.html": {
+    "mtime": 1795374886.7090116,
+    "seen": 1795375567.6399941,
+    "ast_hash": "169288ee5c48dad5904afb2dfe85f935",
+    "semantic_hash": "169288ee5c48dad5904afb2dfe85f935"
+  },
+  "docs/figma/home.png": {
+    "mtime": 1795374595.2525916,
+    "seen": 1795375567.6399941,
+    "ast_hash": "ba981de56f968e59e72c9aa98e51fe6d",
+    "semantic_hash": "ba981de56f968e59e72c9aa98e51fe6d"
+  },
+  "docs/figma/login.png": {
+    "mtime": 1795374548.9463296,
+    "seen": 1795375567.6399941,
+    "ast_hash": "74915c3326741378fa4f14a5f344468c",
+    "semantic_hash": "74915c3326741378fa4f14a5f344468c"
+  },
+  "docs/figma/register.png": {
+    "mtime": 1795374570.74494,
+    "seen": 1795375567.6399941,
+    "ast_hash": "36638cd2751a33f65ae091b9c2147ae3",
+    "semantic_hash": "36638cd2751a33f65ae091b9c2147ae3"
+  },
+  "frontend/public/favicon.svg": {
+    "mtime": 1795374809.850602,
+    "seen": 1795375567.6399941,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": "7e840862161341271697daa99a40d76b"
+  },
+  "frontend/public/icons.svg": {
+    "mtime": 1795374809.9393804,
+    "seen": 1795375567.6399941,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": "3b4fcfcf393eca4d264dca4a4663bc37"
+  },
+  "frontend/src/assets/hero.png": {
+    "mtime": 1795374809.6889763,
+    "seen": 1795375567.6399941,
+    "ast_hash": "aead493361b27e7510691c5d7072dfc1",
+    "semantic_hash": "aead493361b27e7510691c5d7072dfc1"
+  },
+  "frontend/src/assets/react.svg": {
+    "mtime": 1795374810.0181787,
+    "seen": 1795375567.6399941,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": "f0402b67b6ce880f65666bb49e841696"
+  },
+  "frontend/src/assets/vite.svg": {
+    "mtime": 1795374810.0977125,
+    "seen": 1795375567.6399941,
+    "ast_hash": "9960a24288958394ac50e57ff638b036",
+    "semantic_hash": "9960a24288958394ac50e57ff638b036"
+  },
+  "backend/src/test/java/com/bodriopopcorn/DatabaseMigrationContractTests.java": {
+    "mtime": 1795380275.2923987,
+    "seen": 1795380284.8590822,
+    "ast_hash": "c2526bd76b6b2e71219a4a3ccb6feb2c",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/Genre.java": {
+    "mtime": 1795375886.2037787,
+    "seen": 1795379252.3648384,
+    "ast_hash": "9c2ba8d8355204db23e15902354b3647",
+    "semantic_hash": "9c2ba8d8355204db23e15902354b3647"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/Review.java": {
+    "mtime": 1795377742.6501427,
+    "seen": 1795379252.3648384,
+    "ast_hash": "43ecd56c8c0a1b7459232bda2ca02360",
+    "semantic_hash": "43ecd56c8c0a1b7459232bda2ca02360"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/ReviewStatus.java": {
+    "mtime": 1795375885.9681096,
+    "seen": 1795379252.3648384,
+    "ast_hash": "d078b66d7130941cb8c217b92263d6a5",
+    "semantic_hash": "d078b66d7130941cb8c217b92263d6a5"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/Role.java": {
+    "mtime": 1795375886.0396602,
+    "seen": 1795379252.3648384,
+    "ast_hash": "beddcd3301bbf76de4733e50090a9834",
+    "semantic_hash": "beddcd3301bbf76de4733e50090a9834"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/RoleName.java": {
+    "mtime": 1795375885.7718308,
+    "seen": 1795379252.3648384,
+    "ast_hash": "50343a63bda7d08bc6215b59499d5dfc",
+    "semantic_hash": "50343a63bda7d08bc6215b59499d5dfc"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/Title.java": {
+    "mtime": 1795377742.6455643,
+    "seen": 1795379252.3648384,
+    "ast_hash": "2c6991d2bd0c09173581bfe6c220469c",
+    "semantic_hash": "2c6991d2bd0c09173581bfe6c220469c"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/TitleType.java": {
+    "mtime": 1795375885.8777046,
+    "seen": 1795379252.3663666,
+    "ast_hash": "b93b29508bba4e4e75c8dc335d612145",
+    "semantic_hash": "b93b29508bba4e4e75c8dc335d612145"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/User.java": {
+    "mtime": 1795377742.6563227,
+    "seen": 1795379252.3663666,
+    "ast_hash": "1942551c88207c6ce6c73fb9a1e16f51",
+    "semantic_hash": "1942551c88207c6ce6c73fb9a1e16f51"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/WatchlistItem.java": {
+    "mtime": 1795377742.6608865,
+    "seen": 1795379252.3663666,
+    "ast_hash": "969ead4dd66785bf4b0a3490e40bdf7d",
+    "semantic_hash": "969ead4dd66785bf4b0a3490e40bdf7d"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/WatchlistItemId.java": {
+    "mtime": 1795375886.4862864,
+    "seen": 1795379252.3663666,
+    "ast_hash": "df986754c3ead4e4ed03d25d9df3ad0c",
+    "semantic_hash": "df986754c3ead4e4ed03d25d9df3ad0c"
+  },
+  "backend/src/main/java/com/bodriopopcorn/repository/GenreRepository.java": {
+    "mtime": 1795377306.0837512,
+    "seen": 1795379252.3673818,
+    "ast_hash": "ec64a823f3cb052a2dc878a49ecce8a7",
+    "semantic_hash": "ec64a823f3cb052a2dc878a49ecce8a7"
+  },
+  "backend/src/main/java/com/bodriopopcorn/repository/ReviewRepository.java": {
+    "mtime": 1795377781.797766,
+    "seen": 1795379252.368397,
+    "ast_hash": "8ec3452db3b8d7240fbe3996b255fbca",
+    "semantic_hash": "8ec3452db3b8d7240fbe3996b255fbca"
+  },
+  "backend/src/main/java/com/bodriopopcorn/repository/RoleRepository.java": {
+    "mtime": 1795375900.1742916,
+    "seen": 1795379252.368397,
+    "ast_hash": "669e0cdd37892d8fa3acbad7ab3ba10d",
+    "semantic_hash": "669e0cdd37892d8fa3acbad7ab3ba10d"
+  },
+  "backend/src/main/java/com/bodriopopcorn/repository/TitleRepository.java": {
+    "mtime": 1795377306.072235,
+    "seen": 1795379252.368397,
+    "ast_hash": "441a1b10cdbc4f533b97693e34e4c843",
+    "semantic_hash": "441a1b10cdbc4f533b97693e34e4c843"
+  },
+  "backend/src/main/java/com/bodriopopcorn/repository/UserRepository.java": {
+    "mtime": 1795377306.0892828,
+    "seen": 1795379252.368397,
+    "ast_hash": "4414eb7629e5505b15050f3e90cdbfe7",
+    "semantic_hash": "4414eb7629e5505b15050f3e90cdbfe7"
+  },
+  "backend/src/main/java/com/bodriopopcorn/repository/WatchlistItemRepository.java": {
+    "mtime": 1795377781.8027744,
+    "seen": 1795379252.368397,
+    "ast_hash": "fc2ec2ddfe8acb3fe22f654b197059be",
+    "semantic_hash": "fc2ec2ddfe8acb3fe22f654b197059be"
+  },
+  "backend/src/test/java/com/bodriopopcorn/AuthIntegrationTests.java": {
+    "mtime": 1795377000.6807332,
+    "seen": 1795379252.3713982,
+    "ast_hash": "ddb7a97ae53355aedd0b76b25e43a8dc",
+    "semantic_hash": "ddb7a97ae53355aedd0b76b25e43a8dc"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/RevokedToken.java": {
+    "mtime": 1795376687.0251665,
+    "seen": 1795379252.3648384,
+    "ast_hash": "9ec9911e7ba4036bd55e36bf0f190aaa",
+    "semantic_hash": "9ec9911e7ba4036bd55e36bf0f190aaa"
+  },
+  "backend/src/main/java/com/bodriopopcorn/repository/RevokedTokenRepository.java": {
+    "mtime": 1795376687.094223,
+    "seen": 1795379252.368397,
+    "ast_hash": "eab4d660a46532dd0b9ca13bba207d0d",
+    "semantic_hash": "eab4d660a46532dd0b9ca13bba207d0d"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/LoginRequest.java": {
+    "mtime": 1795376693.8038795,
+    "seen": 1795379252.35984,
+    "ast_hash": "9086f6edb277f7aea8f3e8610415e2c5",
+    "semantic_hash": "9086f6edb277f7aea8f3e8610415e2c5"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/RegisterRequest.java": {
+    "mtime": 1795380353.1748483,
+    "seen": 1795380362.0003529,
+    "ast_hash": "bbfb86c2857c0766e9f4e1114e568a98",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/ApiErrorResponse.java": {
+    "mtime": 1795376694.0542424,
+    "seen": 1795379252.3628552,
+    "ast_hash": "a8afbc6225e366ee94f4bb3c419f55ed",
+    "semantic_hash": "a8afbc6225e366ee94f4bb3c419f55ed"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/AuthResponse.java": {
+    "mtime": 1795376693.8573802,
+    "seen": 1795379252.3628552,
+    "ast_hash": "898119d6ee65286d142004011c7b2ce5",
+    "semantic_hash": "898119d6ee65286d142004011c7b2ce5"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/CurrentUserResponse.java": {
+    "mtime": 1795376693.9442286,
+    "seen": 1795379252.3628552,
+    "ast_hash": "0351795c4aea7faca262112cd3248e65",
+    "semantic_hash": "0351795c4aea7faca262112cd3248e65"
+  },
+  "backend/src/main/java/com/bodriopopcorn/exception/EmailAlreadyRegisteredException.java": {
+    "mtime": 1795376694.161461,
+    "seen": 1795379252.3673818,
+    "ast_hash": "ec68ef0b5e9dfa71a9f52576c35c8a1b",
+    "semantic_hash": "ec68ef0b5e9dfa71a9f52576c35c8a1b"
+  },
+  "backend/src/main/java/com/bodriopopcorn/exception/ApiErrorWriter.java": {
+    "mtime": 1795376702.8962538,
+    "seen": 1795379252.3673818,
+    "ast_hash": "8d1b379bea7d57ba3c60f25554e91e68",
+    "semantic_hash": "8d1b379bea7d57ba3c60f25554e91e68"
+  },
+  "backend/src/main/java/com/bodriopopcorn/exception/ApiExceptionHandler.java": {
+    "mtime": 1795380979.565695,
+    "seen": 1795380988.384928,
+    "ast_hash": "85cd2a8ab93fbe65ac8ce3c30d747692",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/security/CustomUserDetailsService.java": {
+    "mtime": 1795376909.8531482,
+    "seen": 1795379252.36938,
+    "ast_hash": "5c38ee4b77f6928ba0e36dc9fb12b5b2",
+    "semantic_hash": "5c38ee4b77f6928ba0e36dc9fb12b5b2"
+  },
+  "backend/src/main/java/com/bodriopopcorn/security/JwtAuthenticationFilter.java": {
+    "mtime": 1795376958.5668628,
+    "seen": 1795379252.36938,
+    "ast_hash": "3422ae0ac339f6f9a2a1622a8d308ec7",
+    "semantic_hash": "3422ae0ac339f6f9a2a1622a8d308ec7"
+  },
+  "backend/src/main/java/com/bodriopopcorn/security/JwtService.java": {
+    "mtime": 1795376725.9891775,
+    "seen": 1795379252.36938,
+    "ast_hash": "3d8934f3c4a3c50494cc9cfab0bcfb80",
+    "semantic_hash": "3d8934f3c4a3c50494cc9cfab0bcfb80"
+  },
+  "backend/src/main/java/com/bodriopopcorn/config/SecurityConfig.java": {
+    "mtime": 1795380353.8006742,
+    "seen": 1795380361.9938207,
+    "ast_hash": "023e0464e622a6bd881cc1e168397ab8",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/controller/AuthController.java": {
+    "mtime": 1795380424.3331406,
+    "seen": 1795380431.5911007,
+    "ast_hash": "904a2aad740cc6584b738e976901444d",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/AuthService.java": {
+    "mtime": 1795380353.787154,
+    "seen": 1795380362.0369864,
+    "ast_hash": "b5e0c7b1aa940495600a163861baf67d",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/bodriopopcorn/DomainApiIntegrationTests.java": {
+    "mtime": 1795377855.7719576,
+    "seen": 1795379252.3723981,
+    "ast_hash": "977bde7392a96b6d483822429f8b63c5",
+    "semantic_hash": "977bde7392a96b6d483822429f8b63c5"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/Person.java": {
+    "mtime": 1795377477.4795039,
+    "seen": 1795379252.3648384,
+    "ast_hash": "1243afef67e68477b82679220aa33518",
+    "semantic_hash": "1243afef67e68477b82679220aa33518"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/PersonRoleType.java": {
+    "mtime": 1795377290.120099,
+    "seen": 1795379252.3648384,
+    "ast_hash": "06a8e975dab6a8b541b025e656736a92",
+    "semantic_hash": "06a8e975dab6a8b541b025e656736a92"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/TitleCredit.java": {
+    "mtime": 1795377539.0170674,
+    "seen": 1795379252.3663666,
+    "ast_hash": "e3414d4f9b7e2121fd69515309724f93",
+    "semantic_hash": "e3414d4f9b7e2121fd69515309724f93"
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/TitleCreditId.java": {
+    "mtime": 1795377290.226194,
+    "seen": 1795379252.3663666,
+    "ast_hash": "ef572398a3a2cc3d49950ab2eb56020b",
+    "semantic_hash": "ef572398a3a2cc3d49950ab2eb56020b"
+  },
+  "backend/src/main/java/com/bodriopopcorn/repository/PersonRepository.java": {
+    "mtime": 1795377306.145921,
+    "seen": 1795379252.3673818,
+    "ast_hash": "641d18894fcaed57cf7aaf9acd681be4",
+    "semantic_hash": "641d18894fcaed57cf7aaf9acd681be4"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/GenreRequest.java": {
+    "mtime": 1795377325.975141,
+    "seen": 1795379252.35984,
+    "ast_hash": "15f2eae6a4fad751907d79fb3d33feda",
+    "semantic_hash": "15f2eae6a4fad751907d79fb3d33feda"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/ModerationRequest.java": {
+    "mtime": 1795377326.6136518,
+    "seen": 1795379252.3608384,
+    "ast_hash": "3c26aa3968be28034a910d6c0eefb80d",
+    "semantic_hash": "3c26aa3968be28034a910d6c0eefb80d"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/PersonRequest.java": {
+    "mtime": 1795377326.104362,
+    "seen": 1795379252.3608384,
+    "ast_hash": "ac1699060918929d53c7f9a208ef9ace",
+    "semantic_hash": "ac1699060918929d53c7f9a208ef9ace"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/ReviewRequest.java": {
+    "mtime": 1795377326.448356,
+    "seen": 1795379252.3608384,
+    "ast_hash": "a3fcb178434d52b134381dfabf55df9f",
+    "semantic_hash": "a3fcb178434d52b134381dfabf55df9f"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/ReviewUpdateRequest.java": {
+    "mtime": 1795377326.5331378,
+    "seen": 1795379252.3608384,
+    "ast_hash": "692d6fb298752c50ccd4fb73bcec4a46",
+    "semantic_hash": "692d6fb298752c50ccd4fb73bcec4a46"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/TitleCreditRequest.java": {
+    "mtime": 1795377326.217394,
+    "seen": 1795379252.3618634,
+    "ast_hash": "e786946ef5c2e067d79d9776648840a6",
+    "semantic_hash": "e786946ef5c2e067d79d9776648840a6"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/TitleRequest.java": {
+    "mtime": 1795377326.2754536,
+    "seen": 1795379252.3618634,
+    "ast_hash": "fe9f1cd4a34b2db3f32c31cbddbdaad3",
+    "semantic_hash": "fe9f1cd4a34b2db3f32c31cbddbdaad3"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/UserUpdateRequest.java": {
+    "mtime": 1795377437.0208774,
+    "seen": 1795379252.3618634,
+    "ast_hash": "7dceb6b741b1835ba40f6ead03892c92",
+    "semantic_hash": "7dceb6b741b1835ba40f6ead03892c92"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/WatchlistRequest.java": {
+    "mtime": 1795377326.7617764,
+    "seen": 1795379252.3618634,
+    "ast_hash": "153bd02391e28494d538e8b4f957baea",
+    "semantic_hash": "153bd02391e28494d538e8b4f957baea"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/GenreResponse.java": {
+    "mtime": 1795377326.0450203,
+    "seen": 1795379252.3628552,
+    "ast_hash": "b24380b8a8084b3cd6b09b6a5c798d30",
+    "semantic_hash": "b24380b8a8084b3cd6b09b6a5c798d30"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/PersonResponse.java": {
+    "mtime": 1795377326.162565,
+    "seen": 1795379252.3628552,
+    "ast_hash": "499a4fdfb5984f4fab4a9c9947f374f6",
+    "semantic_hash": "499a4fdfb5984f4fab4a9c9947f374f6"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/ReviewResponse.java": {
+    "mtime": 1795377326.69893,
+    "seen": 1795379252.36384,
+    "ast_hash": "495238262a8877a9dddba4542f303c30",
+    "semantic_hash": "495238262a8877a9dddba4542f303c30"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/TitleCreditResponse.java": {
+    "mtime": 1795377326.3335707,
+    "seen": 1795379252.36384,
+    "ast_hash": "962672f79cde3c5034293d78b49cecdd",
+    "semantic_hash": "962672f79cde3c5034293d78b49cecdd"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/TitleResponse.java": {
+    "mtime": 1795377326.3881586,
+    "seen": 1795379252.36384,
+    "ast_hash": "456e59eff4c33701ed182371165671da",
+    "semantic_hash": "456e59eff4c33701ed182371165671da"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/TitleSummaryResponse.java": {
+    "mtime": 1795377326.833363,
+    "seen": 1795379252.36384,
+    "ast_hash": "f0172d3566c0a9b18602352edfcb8168",
+    "semantic_hash": "f0172d3566c0a9b18602352edfcb8168"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/UserResponse.java": {
+    "mtime": 1795377326.998427,
+    "seen": 1795379252.36384,
+    "ast_hash": "b110f888ac963c8b56533c21d77afbff",
+    "semantic_hash": "b110f888ac963c8b56533c21d77afbff"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/WatchlistResponse.java": {
+    "mtime": 1795377326.887206,
+    "seen": 1795379252.3648384,
+    "ast_hash": "eee5b430d267776338064754c191dc98",
+    "semantic_hash": "eee5b430d267776338064754c191dc98"
+  },
+  "backend/src/main/java/com/bodriopopcorn/exception/ResourceNotFoundException.java": {
+    "mtime": 1795377355.3382895,
+    "seen": 1795379252.3673818,
+    "ast_hash": "72f2dc4467d3490a1e9fc89c55edb072",
+    "semantic_hash": "72f2dc4467d3490a1e9fc89c55edb072"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/PageableSupport.java": {
+    "mtime": 1795377355.4011283,
+    "seen": 1795379252.36938,
+    "ast_hash": "218e8731826d9ccf51ac783e253f23e9",
+    "semantic_hash": "218e8731826d9ccf51ac783e253f23e9"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/PersonSpecifications.java": {
+    "mtime": 1795377355.5240579,
+    "seen": 1795379252.37038,
+    "ast_hash": "dd3c52b689a01013bb4573df91ad5f15",
+    "semantic_hash": "dd3c52b689a01013bb4573df91ad5f15"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/ReviewSpecifications.java": {
+    "mtime": 1795377355.6332674,
+    "seen": 1795379252.37038,
+    "ast_hash": "f94332c2d13f1cd06d032ecd47b8a50d",
+    "semantic_hash": "f94332c2d13f1cd06d032ecd47b8a50d"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/TitleSpecifications.java": {
+    "mtime": 1795377355.4567406,
+    "seen": 1795379252.3713982,
+    "ast_hash": "93af2f51bf3875a842f34e378072cb2e",
+    "semantic_hash": "93af2f51bf3875a842f34e378072cb2e"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/UserSpecifications.java": {
+    "mtime": 1795377355.5773747,
+    "seen": 1795379252.3713982,
+    "ast_hash": "f882b570731c008298d1556550516d7b",
+    "semantic_hash": "f882b570731c008298d1556550516d7b"
+  },
+  "backend/src/main/java/com/bodriopopcorn/controller/GenreController.java": {
+    "mtime": 1795377680.8078485,
+    "seen": 1795379252.3588595,
+    "ast_hash": "b973dea348da82178a35857b87c86ace",
+    "semantic_hash": "b973dea348da82178a35857b87c86ace"
+  },
+  "backend/src/main/java/com/bodriopopcorn/controller/PersonController.java": {
+    "mtime": 1795377680.820094,
+    "seen": 1795379252.3588595,
+    "ast_hash": "e7e61e2303cbf0e7b2e852590424c7ff",
+    "semantic_hash": "e7e61e2303cbf0e7b2e852590424c7ff"
+  },
+  "backend/src/main/java/com/bodriopopcorn/controller/TitleController.java": {
+    "mtime": 1795377390.40015,
+    "seen": 1795379252.35984,
+    "ast_hash": "7630b859ab68b5c1495c713742af0f6e",
+    "semantic_hash": "7630b859ab68b5c1495c713742af0f6e"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/GenreService.java": {
+    "mtime": 1795377680.802341,
+    "seen": 1795379252.36938,
+    "ast_hash": "da0c5b334a5153df1f2fb10f5c44085b",
+    "semantic_hash": "da0c5b334a5153df1f2fb10f5c44085b"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/PersonService.java": {
+    "mtime": 1795377680.8138638,
+    "seen": 1795379252.37038,
+    "ast_hash": "816f9eb34dbd1935c56820da966179ca",
+    "semantic_hash": "816f9eb34dbd1935c56820da966179ca"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/TitleService.java": {
+    "mtime": 1795377578.9235432,
+    "seen": 1795379252.37038,
+    "ast_hash": "c5ef76b35cf9a7cbdebb27e092a99465",
+    "semantic_hash": "c5ef76b35cf9a7cbdebb27e092a99465"
+  },
+  "backend/src/main/java/com/bodriopopcorn/controller/ReviewController.java": {
+    "mtime": 1795377680.8270946,
+    "seen": 1795379252.3588595,
+    "ast_hash": "94567a97e715981af9c704d48ed58635",
+    "semantic_hash": "94567a97e715981af9c704d48ed58635"
+  },
+  "backend/src/main/java/com/bodriopopcorn/controller/WatchlistController.java": {
+    "mtime": 1795377422.841148,
+    "seen": 1795379252.35984,
+    "ast_hash": "4b2bac53a3881bbd333237a578395b1e",
+    "semantic_hash": "4b2bac53a3881bbd333237a578395b1e"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/ReviewService.java": {
+    "mtime": 1795380353.7911527,
+    "seen": 1795380362.038996,
+    "ast_hash": "4de54aa2433863b36865a863d3e3af17",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/WatchlistService.java": {
+    "mtime": 1795377422.7748709,
+    "seen": 1795379252.3713982,
+    "ast_hash": "5f283436121b478719d3bb95a4fcb2e8",
+    "semantic_hash": "5f283436121b478719d3bb95a4fcb2e8"
+  },
+  "backend/src/main/java/com/bodriopopcorn/controller/UserController.java": {
+    "mtime": 1795377855.766435,
+    "seen": 1795379252.35984,
+    "ast_hash": "5582d09222beba965399d4aff8c6a43d",
+    "semantic_hash": "5582d09222beba965399d4aff8c6a43d"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/UserService.java": {
+    "mtime": 1795377781.8102932,
+    "seen": 1795379252.3713982,
+    "ast_hash": "1f5a7b521d39c66c4991ca37059d0534",
+    "semantic_hash": "1f5a7b521d39c66c4991ca37059d0534"
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/UserProfileUpdateRequest.java": {
+    "mtime": 1795377680.796827,
+    "seen": 1795379252.3618634,
+    "ast_hash": "861a3a1691932874c67c7603a48f533c",
+    "semantic_hash": "861a3a1691932874c67c7603a48f533c"
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/TitleRatingService.java": {
+    "mtime": 1795377714.1910617,
+    "seen": 1795379252.37038,
+    "ast_hash": "a3027b443dbf0c499c547c8031167b68",
+    "semantic_hash": "a3027b443dbf0c499c547c8031167b68"
+  },
+  "bruno/bruno.json": {
+    "mtime": 1795378104.2701964,
+    "seen": 1795379252.3723981,
+    "ast_hash": "f3d45a5098187a640a492b5524cf145c",
+    "semantic_hash": "f3d45a5098187a640a492b5524cf145c",
+    "ast_empty": true
+  },
+  "frontend/src/auth/validation.test.js": {
+    "mtime": 1795380242.0880878,
+    "seen": 1795380248.9804277,
+    "ast_hash": "0d9c8a4221efd9dcf601dcecc196ea52",
+    "semantic_hash": ""
+  },
+  "frontend/src/auth/validation.js": {
+    "mtime": 1795380424.349012,
+    "seen": 1795380431.611884,
+    "ast_hash": "190479fc7fb2be81078b969c8dceb000",
+    "semantic_hash": ""
+  },
+  "frontend/src/api/client.test.js": {
+    "mtime": 1795380242.0920854,
+    "seen": 1795380248.9784331,
+    "ast_hash": "41cf1ed0efd0566958b0808b9412072e",
+    "semantic_hash": ""
+  },
+  "frontend/src/api/client.js": {
+    "mtime": 1795380424.3521144,
+    "seen": 1795380431.608888,
+    "ast_hash": "5d58e82bc645dcc1c0992e3e4730425b",
+    "semantic_hash": ""
+  },
+  "frontend/src/auth/ProtectedRoute.jsx": {
+    "mtime": 1795378662.9227633,
+    "seen": 1795379252.374396,
+    "ast_hash": "39ff82cb60b97d4f407f538b273a29dc",
+    "semantic_hash": "39ff82cb60b97d4f407f538b273a29dc"
+  },
+  "frontend/src/auth/AuthContext.js": {
+    "mtime": 1795378662.8297734,
+    "seen": 1795379252.3733969,
+    "ast_hash": "f692142b1dd262c2275ab0b01fbd4187",
+    "semantic_hash": "f692142b1dd262c2275ab0b01fbd4187"
+  },
+  "frontend/src/auth/AuthProvider.jsx": {
+    "mtime": 1795378977.55756,
+    "seen": 1795379252.374396,
+    "ast_hash": "1e4ec35e2cd10b1509f54df631fad5ca",
+    "semantic_hash": "1e4ec35e2cd10b1509f54df631fad5ca"
+  },
+  "frontend/src/auth/useAuth.js": {
+    "mtime": 1795378662.9162412,
+    "seen": 1795379252.374396,
+    "ast_hash": "f3f70e888f9ceeda9a1460082336a189",
+    "semantic_hash": "f3f70e888f9ceeda9a1460082336a189"
+  },
+  "frontend/src/auth/tokenStorage.test.js": {
+    "mtime": 1795378836.5008035,
+    "seen": 1795379252.374396,
+    "ast_hash": "6a644086e3a12905da8197401bdcc051",
+    "semantic_hash": "6a644086e3a12905da8197401bdcc051"
+  },
+  "frontend/src/auth/tokenStorage.js": {
+    "mtime": 1795378853.3787377,
+    "seen": 1795379252.374396,
+    "ast_hash": "4d47fa8c4d25d9e988d4f60102d45140",
+    "semantic_hash": "4d47fa8c4d25d9e988d4f60102d45140"
+  },
+  "frontend/src/auth/AuthField.jsx": {
+    "mtime": 1795378947.7098856,
+    "seen": 1795379252.3733969,
+    "ast_hash": "c345c593e00e61252f635e1bc9987269",
+    "semantic_hash": "c345c593e00e61252f635e1bc9987269"
+  },
+  "frontend/src/auth/AuthLayout.jsx": {
+    "mtime": 1795378947.6522467,
+    "seen": 1795379252.374396,
+    "ast_hash": "f1c230a7d4c3a24ce6ef0de494aca992",
+    "semantic_hash": "f1c230a7d4c3a24ce6ef0de494aca992"
+  },
+  "frontend/src/layout/AppLayout.jsx": {
+    "mtime": 1795379683.0577223,
+    "seen": 1795379690.0617282,
+    "ast_hash": "6c34dfd0c5649437368a9dac7b48eacb",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/LoginPage.jsx": {
+    "mtime": 1795380424.3621714,
+    "seen": 1795380431.6128829,
+    "ast_hash": "3d00b7a2b949873333092af9b39221a0",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/ProfilePage.jsx": {
+    "mtime": 1795379782.965591,
+    "seen": 1795379789.054211,
+    "ast_hash": "63ebb557e11963bb1bab28997813cd78",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/RegisterPage.jsx": {
+    "mtime": 1795378947.816668,
+    "seen": 1795379252.3763819,
+    "ast_hash": "ff0dbd7cbd5433700f8d9e7153bf04c8",
+    "semantic_hash": "ff0dbd7cbd5433700f8d9e7153bf04c8"
+  },
+  "frontend/src/api/pagination.test.js": {
+    "mtime": 1795379429.9549308,
+    "seen": 1795379436.624105,
+    "ast_hash": "14a494b7b62522a13f50f6bca425948a",
+    "semantic_hash": ""
+  },
+  "frontend/src/api/pagination.js": {
+    "mtime": 1795379469.153194,
+    "seen": 1795379475.3571205,
+    "ast_hash": "6f1fbb8a6cac590c00d904e904048502",
+    "semantic_hash": ""
+  },
+  "frontend/src/api/usePagedData.js": {
+    "mtime": 1795379482.1568067,
+    "seen": 1795379488.0307314,
+    "ast_hash": "4273b59b088a9325fe616182ca6c7b94",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/Pagination.jsx": {
+    "mtime": 1795379495.0128071,
+    "seen": 1795379501.2227476,
+    "ast_hash": "c667161f2225c5363e111dcc1032a5ac",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/CatalogPage.jsx": {
+    "mtime": 1795381977.843056,
+    "seen": 1795381986.1567206,
+    "ast_hash": "cffab119f43eef19b16d8606f36803f6",
+    "semantic_hash": ""
+  },
+  "frontend/src/api/useApiResource.js": {
+    "mtime": 1795379514.2923372,
+    "seen": 1795379520.4906282,
+    "ast_hash": "ca16c9dfcf45d5b673614a49ac7df02d",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ReviewList.jsx": {
+    "mtime": 1795379514.3492205,
+    "seen": 1795379520.49261,
+    "ast_hash": "ba3a01f266da18b278c65c5eab7c612f",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/TitleDetailPage.jsx": {
+    "mtime": 1795379585.5601807,
+    "seen": 1795379591.8134027,
+    "ast_hash": "69d7790f0035506c5f5e282a79c48047",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ConfirmModal.jsx": {
+    "mtime": 1795379606.7319455,
+    "seen": 1795379613.2182193,
+    "ast_hash": "e5bbd9d5669e7c99e4047d0123346220",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/ModerationPage.jsx": {
+    "mtime": 1795379606.9143312,
+    "seen": 1795379613.2192223,
+    "ast_hash": "b8304499bb1787d05184bd68d652ac66",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/MyReviewsPage.jsx": {
+    "mtime": 1795379606.857183,
+    "seen": 1795379613.2192223,
+    "ast_hash": "4bf166c2d54023b41f2067bb05f3421c",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/WatchlistPage.jsx": {
+    "mtime": 1795379606.7942946,
+    "seen": 1795379613.2202024,
+    "ast_hash": "457ef9f0fe0a04f697e6c9aef1d639f5",
+    "semantic_hash": ""
+  },
+  "frontend/src/admin/resources.test.js": {
+    "mtime": 1795379623.3589084,
+    "seen": 1795379630.379965,
+    "ast_hash": "dab4b08272ce17bf99e800710c2a1081",
+    "semantic_hash": ""
+  },
+  "frontend/src/admin/resources.js": {
+    "mtime": 1795379657.5875993,
+    "seen": 1795379664.592734,
+    "ast_hash": "d8cb6f16448950141c1cdad8fc814435",
+    "semantic_hash": ""
+  },
+  "frontend/src/api/useDebouncedValue.js": {
+    "mtime": 1795379657.522925,
+    "seen": 1795379664.5947351,
+    "ast_hash": "4665cc7da5f18b2e4d6064e8653ac6cd",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/AdminResourcesPage.jsx": {
+    "mtime": 1795379782.9605908,
+    "seen": 1795379789.054211,
+    "ast_hash": "d800069c30e562bcdbc29f1b9ab6bf17",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/AdminReviewsPage.jsx": {
+    "mtime": 1795379683.043818,
+    "seen": 1795379690.0617282,
+    "ast_hash": "7d6f963b3e59c39130d72d8a2864e969",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/bodriopopcorn/PasswordResetIntegrationTests.java": {
+    "mtime": 1795381085.4864378,
+    "seen": 1795381086.3283253,
+    "ast_hash": "543a274bf2aba9462fbb45322cfd57e8",
+    "semantic_hash": ""
+  },
+  "docs/fase-7.tdd.md": {
+    "mtime": 1795379988.0010765,
+    "seen": 1795380189.831567,
+    "ast_hash": "01c59fbbf41a64b0b5732ecb0434de7b",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/config/AsyncConfig.java": {
+    "mtime": 1795380353.000003,
+    "seen": 1795380361.9938207,
+    "ast_hash": "fe07dac6f4ef4aa0b9608373311967ce",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/ForgotPasswordRequest.java": {
+    "mtime": 1795380353.0561047,
+    "seen": 1795380361.997353,
+    "ast_hash": "7a3625e429b8396c59102cc6cb729d86",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/request/ResetPasswordRequest.java": {
+    "mtime": 1795380353.116991,
+    "seen": 1795380362.0003529,
+    "ast_hash": "099edb9f25b23d76c32b9557ce92f307",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/dto/response/MessageResponse.java": {
+    "mtime": 1795380353.171342,
+    "seen": 1795380362.0098827,
+    "ast_hash": "3e0d0a6b992c93ab429d12c54e05290e",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/entity/PasswordResetToken.java": {
+    "mtime": 1795380515.4885957,
+    "seen": 1795380524.3483787,
+    "ast_hash": "f017fae124e9e70a5accbf34c602b3f9",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/repository/PasswordResetTokenRepository.java": {
+    "mtime": 1795380594.1033597,
+    "seen": 1795380604.3770568,
+    "ast_hash": "d0961aed8fd35d09b5a8bbecba515fe8",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/EmailService.java": {
+    "mtime": 1795380549.4136982,
+    "seen": 1795380559.5782988,
+    "ast_hash": "bc728fc66b3face1afde95dad95d8a4a",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/NotificationScheduler.java": {
+    "mtime": 1795380353.386975,
+    "seen": 1795380362.0379963,
+    "ast_hash": "f35e9aab117293d34baa736121bd55f0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/PasswordResetService.java": {
+    "mtime": 1795381078.8357985,
+    "seen": 1795381086.3253264,
+    "ast_hash": "da636d497b400c95ae4db5983dd2442a",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/SmsService.java": {
+    "mtime": 1795380353.652138,
+    "seen": 1795380362.0409937,
+    "ast_hash": "d0a77c2d76d76b2bffe5130e6b3fcff0",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/TwilioMessagingClient.java": {
+    "mtime": 1795380470.611472,
+    "seen": 1795380487.7139342,
+    "ast_hash": "08d62f4c3c7c640a52e656e5955dc883",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/WhatsAppService.java": {
+    "mtime": 1795380353.7183523,
+    "seen": 1795380362.0429955,
+    "ast_hash": "572e35db100f2be6f3098ba491e2d329",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/ForgotPasswordPage.jsx": {
+    "mtime": 1795380424.433918,
+    "seen": 1795380431.6128829,
+    "ast_hash": "aa0d18066fd4d442eacc1aec1ad6edbd",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/ResetPasswordPage.jsx": {
+    "mtime": 1795380424.4914737,
+    "seen": 1795380431.6138713,
+    "ast_hash": "a77efd7ec9f83de50b3e28abffce38cc",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/config/PasswordResetRateLimitInterceptor.java": {
+    "mtime": 1795380979.4966042,
+    "seen": 1795380988.3573625,
+    "ast_hash": "a277fb929ccffd407674769c1f3a7c30",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/config/WebConfig.java": {
+    "mtime": 1795380979.5601785,
+    "seen": 1795380988.3573625,
+    "ast_hash": "07edd79236e33aa2133f7119a101bad5",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/exception/TooManyRequestsException.java": {
+    "mtime": 1795380979.4226778,
+    "seen": 1795380988.3879511,
+    "ast_hash": "a46b854a3936704fb69d992377254c74",
+    "semantic_hash": ""
+  },
+  "backend/src/main/java/com/bodriopopcorn/service/PasswordResetRateLimiter.java": {
+    "mtime": 1795380979.3696158,
+    "seen": 1795380988.3974879,
+    "ast_hash": "d8a8d7bffc747669750e28ef336883d4",
+    "semantic_hash": ""
+  },
+  "backend/src/test/java/com/bodriopopcorn/NotificationServiceTests.java": {
+    "mtime": 1795381355.2517374,
+    "seen": 1795381366.033104,
+    "ast_hash": "02f3bb228290a77bcb703ca5da9f66a8",
+    "semantic_hash": ""
+  },
+  "docs/fase-8.tdd.md": {
+    "mtime": 1795381605.756313,
+    "seen": 1795381986.158721,
+    "ast_hash": "5ab9bc89578cb78431fd2f7ab0314419",
+    "semantic_hash": ""
+  },
+  "docs/fase-9-despliegue.md": {
+    "mtime": 1795381287.329882,
+    "seen": 1795381343.929738,
+    "ast_hash": "3ce91f0e7a568779cac2ff28ff1ddfa8",
+    "semantic_hash": ""
+  },
+  "frontend/package-lock.json": {
+    "mtime": 1795374842.4329212,
+    "seen": 1795379436.6322277,
+    "ast_hash": "861709b618115d45c9c4d75ed3d54652",
+    "semantic_hash": ""
+  }
+}
