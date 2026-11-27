@@ -275,6 +275,27 @@ class DomainApiIntegrationTests {
 	}
 
 	@Test
+	void profilePhoneMustUseInternationalFormat() throws Exception {
+		String token = register();
+		for (String phone : new String[] {"+525512345678", "+15551234567", "+123456789012345", "", null}) {
+			String value = phone == null ? "null" : "\"" + phone + "\"";
+			mockMvc.perform(put("/api/users/me")
+							.header("Authorization", "Bearer " + token)
+							.contentType(MediaType.APPLICATION_JSON)
+							.content("{\"fullName\":\"Domain Test\",\"phone\":" + value + "}"))
+					.andExpect(status().isOk());
+		}
+		for (String phone : new String[] {"9511292384", "+0", "+1", "+1234567890123456", "+52 9511292384", "+52abc"}) {
+			mockMvc.perform(put("/api/users/me")
+							.header("Authorization", "Bearer " + token)
+							.contentType(MediaType.APPLICATION_JSON)
+							.content("{\"fullName\":\"Domain Test\",\"phone\":\"" + phone + "\"}"))
+					.andExpect(status().isBadRequest())
+					.andExpect(jsonPath("$.fieldErrors.phone").exists());
+		}
+	}
+
+	@Test
 	void userAdministrationIsAdminOnlyAndNeverReturnsPasswordHash() throws Exception {
 		String userToken = register();
 		mockMvc.perform(get("/api/users/me").header("Authorization", "Bearer " + userToken))
@@ -284,7 +305,7 @@ class DomainApiIntegrationTests {
 		mockMvc.perform(put("/api/users/me")
 						.header("Authorization", "Bearer " + userToken)
 						.contentType(MediaType.APPLICATION_JSON)
-						.content("{\"fullName\":\"Updated Domain User\",\"phone\":\"555-0101\"}"))
+						.content("{\"fullName\":\"Updated Domain User\",\"phone\":\"+15555550101\"}"))
 				.andExpect(status().isOk())
 				.andExpect(jsonPath("$.fullName").value("Updated Domain User"));
 		mockMvc.perform(get("/api/users").header("Authorization", "Bearer " + userToken))

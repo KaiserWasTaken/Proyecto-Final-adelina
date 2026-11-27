@@ -4,10 +4,20 @@ import {
   validateForgotPassword,
   validateLogin,
   validatePasswordReset,
+  validateProfilePhone,
   validateRegistration,
 } from './validation.js'
 
 describe('auth form validation', () => {
+  it('accepts an optional international profile phone and rejects invalid formats', () => {
+    for (const phone of ['', ' ', '+525512345678', '+15551234567', '+123456789012345']) {
+      assert.equal(validateProfilePhone(phone), '')
+    }
+    for (const phone of ['9511292384', '+0', '+1', '+1234567890123456', '+52 9511292384', '+52abc']) {
+      assert.ok(validateProfilePhone(phone), phone)
+    }
+  })
+
   it('accepts valid registration details', () => {
     const values = {
       email: 'ana@example.com',

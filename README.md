@@ -61,6 +61,8 @@ La aplicación usa el JWT de la sesión para proteger las rutas y los endpoints.
 
 En el perfil se puede subir una foto JPEG o PNG de hasta 2 MiB y 4096 × 4096 píxeles. La imagen se guarda en MySQL y aparece en la barra superior; sin foto se muestran iniciales. Para permitir este tamaño en el VPS, configura `client_max_body_size 3m` en la ubicación `/api/` de Nginx y los límites `spring.servlet.multipart` del ejemplo en el backend. Incluye la tabla `user_avatars` al respaldar datos reales.
 
+El teléfono del perfil es opcional; si se proporciona, debe llevar `+`, código de país y hasta 15 dígitos, sin espacios ni guiones (por ejemplo, `+525512345678`). Este formato no confirma que el número exista o pertenezca al usuario.
+
 ## Base de datos
 
 Las migraciones se encuentran en `backend/src/main/resources/db/migration`. `V1` crea roles, usuarios, títulos, géneros, reseñas y watchlist; `title_genres` implementa la relación N:M entre títulos y géneros. `V2` carga 15 usuarios, títulos, géneros y reseñas, incluyendo los tres roles. `V3` crea la lista de revocación de JWT. `V4` agrega personas y créditos del elenco/dirección, `V5` carga 15 personas y sus asociaciones de ejemplo, `V6` almacena hashes de tokens de recuperación de contraseña, `V7`–`V8` vinculan de forma única los títulos locales con TMDB, `V9` identifica a las personas importadas de TMDB, `V10` guarda avatares y `V11` vincula identidades de Google.
